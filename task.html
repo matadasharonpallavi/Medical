@@ -1,0 +1,519 @@
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bootstrap Carousel with Captions</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+.section a{
+Position :relative;
+top:10px;
+left:30px;
+text-decoration:none;
+Padding:10px;
+color:black;
+
+}
+.carousel-inner img{
+width :500x;
+height:400x;
+}
+.section2{
+position:absolute;
+top:250px;
+left:250px;
+}
+.card-body:hover{
+color:blue;
+}
+.section5{
+position:absolute;
+top:1375px;
+background-color:blue;
+height:300px;
+width:1100px;
+opacity:0.7;
+}
+.section8{
+position:absolute;
+top:2410px;
+background-color:#2584b8;
+height:300px;
+width:1150px;
+opacity:0.8;
+}
+
+.section13 img{
+position:absolute;
+padding-left:180px;
+top:5910px;
+
+}
+.section15{
+background-color:#a8b0e6;
+height:200px;
+width:1150px;
+padding-left:100px;
+}
+.section18{
+background-color:blue;
+height:300px;
+width:1150px;
+
+padding-left:100px;
+}
+.section20{
+background-color:#1842b5;
+height:35px;
+width:1150px;
+text-align:center;
+padding-left:100px;
+color:white;
+}
+</style>
+</head>
+<body>
+<div class="section">
+<a href="">About</a>
+<a href="">Doctors</a>
+<a href="">Contact </a>
+<a href="">FAQ</a>
+<a href=""  style="left:500px" ><i class="fa-duotone fa-phone" style="color:blue"></i>+880 1234 56789</a>
+<a href="" style="left:550px"> <i class="fa-regular fa-envelope" style="color:blue"></i> email@domain.com</a>
+
+</div>
+<hr width="100%">
+<div id="section1">
+<div class="navbar">
+
+<a  href="" class="navbar-brand"><img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/logo.png"></a>
+<a class="nav-link dropdown-toggle" href="" style="text-decoration-line:overline;">Home</a>
+<a class="nav-link" href="">Doctor</a>
+<a class="nav-link" href="">Services </a>
+<a  href="" class="nav-link dropdown-toggle">Pages</a>
+<a  href=""  class="nav-link dropdown-toggle">Blogs</a>
+<a class="nav-link" href="">Contact us</a>
+<a class="nav-link" href=""><button class="btn btn-primary">Book Appointment </button></a>
+</dv>
+</div>
+<div class="container-lg my-3">
+<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+<ol class="carousel-indicators">
+<li data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></li>
+<li data-bs-target="#myCarousel" data-bs-slide-to="1"></li>
+<li data-bs-target="#myCarousel" data-bs-slide-to="2"></li>
+</ol>
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="https://img.freepik.com/premium-photo/portrait-senior-doctor-office-sitting-desk_358354-5398.jpg" width="500px"
+height="400px" class="d-block w-100" alt="slide 1">
+</div>
+<div class="carousel-item">
+<img src="https://www.businesstourismtimes.com/wp-content/uploads/2017/09/DOCTORS-STRIKE-2-696x522.jpg"  width="500px"
+height="400px" class="d-block w-100" alt="slide 1">
+</div>
+<div class="carousel-item">
+<img src="http://t0.gstatic.com/images?q=tbn:ANd9GcQ6nuYSfzoCbyUYl4gVLP6iSe-ocKMPaDOzshBkrmyzRGyiQkeG"  width="500px"
+height="400px" class="d-block w-100" alt="slide 1">
+</div>
+<a href="#myCarousel" data-bs-slide="next" class="carousel-control-next">
+<span class="carousel-control-next-icon"></span>
+</a>
+<a href="#myCarousel" data-bs-slide="prev" class="carousel-control-prev">
+<span class="carousel-control-prev-icon"></span>
+</a>
+</div>
+</div>
+<br><br><br>
+<div class="section2">
+<h1>We Provide <span style="color:blue;">Medical </span>Services<br> That you can <span style="color:blue;">Trust</span></h1>
+<p>Lorem ipsum dolor sit amet,consectetur adispiscing elit,Mauris sed nisl pellenteseque,<br>faucibus libero eu,gravida,guam</p>
+<button class="btn btn-primary">Get Appointment </button>
+<button class="btn btn-dark">Learn More </button>
+
+</div>
+<div class="m-4">
+<div class="row">
+<div class="col-4">
+<div class="card text-white bg-primary mb-4">
+<div class="card-body">
+<p>Lorem Amet</p>
+<h5 class="card-title">Emergency Cases</h5>
+<p>Lorem ipsum sit amet consectetur adipiscing elit. Vivamus et erat in lacus convallis sodale.</p>
+
+<h6>LEARN MORE</h6>
+</div>
+</div>
+</div>
+<div class="col-4">
+<div class="card text-white bg-primary mb-4">
+<div class="card-body">
+<p>Fusce Porttitor</p>
+<h5 class="card-title">Doctors Timetable</h5>
+<p>Lorem ipsum sit amet consectetur adipiscing elit. Vivamus et erat in lacus convallis sodales.</p>
+
+<h6>LEARN MORE</h6>
+</div>
+</div>
+</div>
+<div class="col-4">
+<div class="card text-white bg-primary mb-4">
+<div class="card-body">
+<p>Donec luctus</p>
+<h5 class="card-title">Opening Hours</h5>
+<p>Monday - Friday8.00-20.00<br>
+Saturday9.00-18.30<br>
+Monday - Thursday9.00-15.00</p>
+<h6>LEARN MORE</h6>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<br><br><br>
+<div class="section3">
+<center><h1>We Are Always Ready To Help <br>You & Your Family</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit praesent aliquet. pretiumts</p></center>
+</div>
+<div class="row" style="padding-left:80px">
+<div class="col-md-4">
+<i class="fa-solid fa-truck-medical" style="font-size:50px;color:blue;padding-left:60px"></i>
+<h3>Emergency Help</h3>
+<p>Lorem ipsum sit,consecture adiisciping elit.Maecenas mi quam vulputate</p>
+</div>
+<div class="col-md-4">
+<i class="fa-solid fa-prescription-bottle-medical" style="font-size:50px;color:blue;padding-left:80px"></i>
+<h3>Enriched Pharmecy</h3>
+<p>Lorem ipsum sit,consecture adiisciping elit.Maecenas mi quam vulputate</p>
+</div>
+<div class="col-md-4">
+<i class="fa-solid fa-stethoscope" style="font-size:50px;color:blue;padding-left:80px"></i>
+<h3>Medical Treatment</h3>
+<p>Lorem ipsum sit,consecture adiisciping elit.Maecenas mi quam vulputate</p>
+</div>
+
+</div>
+<br><br><br>
+<div class="section4">
+<img src="https://img.freepik.com/premium-photo/team-doctors-are-ready-help-treat-patients-infected-with-covid-19_109549-3030.jpg" width="1100px" height="300px" style="left:0px">
+</div>
+<div class="section5">
+<div class="row" style="padding-left:80px">
+<div class="col-md-3">
+<i class="fa-solid fa-house" style="font-size:50px;color:white;padding-top:90px;padding-left:40px;"></i>
+<center><h5 style="color:white">3468<br>
+Hospital Rooms</h5></center>
+</div>
+
+<div class="col-md-3">
+<i class="fa-solid fa-person" style="font-size:50px;color:white;padding-top:90px;padding-left:40px;"></i>
+<center><h5 style="color:white">
+
+557<br>Specialist Doctors</h5></center>
+</div>
+<div class="col-md-3">
+<i class="fa-solid fa-face-smile" style="font-size:50px;color:white;padding-top:90px;padding-left:40px;"></i>
+<center><h5 style="color:white">4379
+<br>Happy Patients
+</h5></center>
+</div>
+<div class="col-md-3">
+<i class="fa-solid fa-calendar-days" style="font-size:50px;color:white;padding-top:90px;padding-left:40px;"></i>
+<center><h5 style="color:white">32<br>Years of Experience
+</h5></center>
+</div>
+
+</div>
+
+</div>
+<div class="section6">
+<center><h1>We Offer Different <br>Services To Improve Your<br> Health</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit <br> praesent aliquet pretiumts</p></center>
+</div>
+<div class="section7">
+<div class="row">
+<div class="col-sm-7">
+
+<h4>WHO WE ARE</h4>
+<hr color="#123cb8"  size="5" width="25%">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit praesent aliquet pretiumts.Maecenas pharetra antege vel est lobortis, a commodo magna rhoncus. In quis nisi non emet quam pharetra commodo. <br><br><br>
+Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+<br>
+>
+
+<p><i class="fa-solid fa-circle-play" style="color:blue"></i>Maecenas vitae luctus nibh.<br>
+<i class="fa-solid fa-circle-play" style="color:blue"></i>Duis massa massa.<br>
+<i class="fa-solid fa-circle-play" style="color:blue"></i>Aliquam feugiat interdum.</p>
+
+<i class="fa-solid fa-circle-play" style="color:blue"></i>Maecenas vitae luctus nibh.<br>
+<i class="fa-solid fa-circle-play" style="color:blue"></i>Duis massa massa.<br>
+<i class="fa-solid fa-circle-play" style="color:blue"></i>Aliquam feugiat interdum.<br></p>
+</div>
+<div class="col-sm-5">
+<img src="https://tecmavengroup.com/wp-content/uploads/2021/05/medical-devices-1-e1621566627455.png" width="500px" height="100%">
+</div>
+</div>
+</div>
+<br><br>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvXhZOiuRXc8iPTe9FviJWqJhIpOtpwigjBA&usqp=CAU" width="1150px" height="300px">
+<div class="section8">
+<center><h1 style="color:white">Do you need <br>Emergency Medical <br>Care? Call @ 1234<br> 56789</h1>
+<p  style="color:white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque porttitor dictum turpis nec gravida.</p>
+<button  style="background-color:white;color:#2584b8">contact now</button>
+<button  style="color:white;background-color:transparent">learn more</button></center>
+ 
+</div>
+<br><br> <div class="section9">
+<center><h1>We Maintain Cleanliness<br>Rules Inside Our Hospital</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p style="color:grey">Lorem ipsum dolor sit amet consectetur adipiscing elit<br>praesent aliquet. pretiumts</p></center>
+<br><br><br>
+<div class="row">
+<div class="col-sm-6">
+<img src="data:image/jpeg;base64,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" width="500px" height="100%">
+</div>
+<div class="col-sm-6">
+<img src="data:image/jpeg;base64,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" width="500px" height="100%">
+</div>
+
+</div>
+<div>
+<br><br><br>
+<div class="section10" style="padding-left:30px">
+<center><h1>We Offer Different Services<br> To Improve Your <br>Health</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+<div class="row" style="padding-left:30px"                                                                                                                                                                                                                                                                                         >
+<div class="col-4">
+<i class="fa-solid fa-prescription-bottle-medical" style="font-size:50px;color:blue;padding-left:70px"></i>
+<h4>General treatment</h4>
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+<div class="col-4">
+<i class="fa-solid fa-tooth" style="font-size:50px;color:blue;padding-left:70px"></i>
+<h4>Teeth Whitening</h4>
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+<div class="col-4">
+<i class="fa-solid fa-heart" style="font-size:50px;color:blue;padding-left:70px"></i>
+<h4>Heart Surgery</h4>
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+<br><br><br>
+<div class="row">
+<div class="col-4">
+<i class="fa-solid fa-ear-listen" style="font-size:50px;color:blue;padding-left:70px"></i>
+<h4>Ear Treatment</h4>
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+<div class="col-4">
+<i class="fa-solid fa-eye" style="font-size:50px;color:blue;padding-left:70px"></i>
+<h4>Vision problems</h4>
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+<div class="col-4">
+ <i class="fa-sharp fa-regular fa-prescription-bottle-me                                                                                                                                                                                                                      dical" style="font-size:50px;color:blue;padding-left:70px"></i>
+<h4>Blood Transcution</h4>
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit<br> praesent aliquet. pretiumts</p></center>
+</div>
+
+</div>
+</div>
+<br><br><br><br><br>
+
+<div class="section11">
+<center><h1>We Provide You The Best <br>Treatment In Resonable <br>Price</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit <br>praesent aliquet. pretiumts</p></center>
+<div class="row">
+<div class="col-4">
+
+<div class="m-4">
+<div class="card" style="width:400px;padding-left:50px">
+<i class="fa-solid fa-scissors" style="font-size:40px;color:blue;padding-left:100px;padding-top:30px"></i>
+<h1>Plastic Suggery</h1>
+<h1 style="color:blue">$199 <span style="color:grey;font-size:20px">/ Per Visit</span></h1>
+<p>Lorem Ipsum Dolor Sit  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Cubitur Sollicitudin Fentum  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Nullam Interdum Enim <i class="fa-regular fa-circle-xmark" style="color:grey"></i></p>
+<p>Donec Ultricies Metus <i class="fa-regular fa-circle-xmark" style="color:grey"></i></p>
+<p>Pellentesque Eget Nibh <i class="fa-regular fa-circle-xmark" style="color:grey"></i></p>
+
+<button style="background-color:blue;color:white">Book Now</button>
+</div>
+</div>
+</div>
+<div class="col-4">
+
+<div class="m-4">
+<div class="card" style="width:400px;padding-left:50">
+<i class="fa-solid fa-tooth" style="font-size:40px;color:blue;padding-left:100px;padding-top:30px"></i>
+<h1>Teeth Whitening</h1>
+<h1 style="color:blue">$299 <span style="color:grey;font-size:20px">/ Per Visit</span></h1>
+<p>Lorem Ipsum Dolor Sit  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Cubitur Sollicitudin Fentum  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Nullam Interdum Enim  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Donec Ultricies Metus <i class="fa-regular fa-circle-xmark" style="color:grey"></i></p>
+<p>Pellentesque Eget Nibh <i class="fa-regular fa-circle-xmark" style="color:grey"></i></p>
+
+<button style="background-color:blue;color:white">Book Now</button>
+</div>
+</div>
+</div>
+<div class="col-4">
+
+<div class="m-4">
+<div class="card" style="width:400px;padding-left:50px">
+<i class="fa-solid fa-heart-pulse" style="font-size:40px;color:blue;padding-left:100px;padding-top:30px"></i>
+<h1>Heart Suggery</h1>
+<h1 style="color:blue">$399 <span style="color:grey;font-size:20px">/ Per Visit</span></h1>
+<p>Lorem Ipsum Dolor Sit  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Cubitur Sollicitudin Fentum  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Nullam Interdum Enim  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Donec Ultricies Metus  <i class="fa-solid fa-check" style="color:blue"></i></p>
+<p>Pellentesque Eget Nibh  <i class="fa-solid fa-check" style="color:blue"></i></p>
+
+<button style="background-color:blue;color:white">Book Now</button>
+</div>
+</div>
+</div>
+
+</div>
+<br><br><br><br><br>
+
+<div class="section12">
+<center><h1>Keep Up With Our Most <br> Recent Medical News.</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit <br>praesent aliquet. pretiumts</p></center>
+ <div id="projects" class="container border my-3 py-3">
+
+<div class="row text-center">
+<div class="col">
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/blog1.jpg" width="250px" height="200px"><br><br><br>
+<button class="bg-info">22 Aug, 2045</button>
+<h1 style="font-size:20px">We have annnocuced our new product.</h1>
+<p style="color:grey">Lorem Ipsum Dolor A Sit Ameti, Consectetur Adipisicing Elit, Sed Do Eiusmod Tempor Incididunt Sed Do Incididunt Sed.</p>
+</div><br>
+<div class="col">
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/blog2.jpg" width="250px" height="200px"><br><br><br>
+<button  class="bg-info">15 Jul, 2045</button>
+<h1 style="font-size:20px">Top five way for solving teeth problems.</h1>
+<p style="color:grey">Lorem Ipsum Dolor A Sit Ameti, Consectetur Adipisicing Elit, Sed Do Eiusmod Tempor Incididunt Sed Do Incididunt Sed.</p>
+</div><br>
+
+<div class="col">
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/blog3.jpg" width="250px" height="200px"><br><br><br>
+<button  class="bg-info">05 Jan, 2045</button>
+<h1 style="font-size:20px">We provide highly business solutions.</h1>
+<p style="color:grey">Lorem Ipsum Dolor A Sit Ameti, Consectetur Adipisicing Elit, Sed Do Eiusmod Tempor Incididunt Sed Do Incididunt Sed.</p>
+</div><br>
+</div>
+</div>
+</div>
+<br><br><br>
+<div class="section14">
+<center>
+<h1>We Are Always Ready To <br>Help You. Book An <br>Appointment</h1>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/section-img.png">
+<p>Lorem ipsum dolor sit amet consectetur adipiscing elit <br>praesent aliquet. pretiumts</p></center></div>
+<br><br><br>
+<div class="section13">
+<form>
+<input type="text" placeholder="Name" style="width:250;height:40;font-size:15px;padding:15px">
+<input type="text" placeholder="Email" style="width:250;height:40;font-size:15px;padding-left:17px"><br><br>
+<input type="text" placeholder="Phone" style="width:250;height:40;font-size:15px;padding:15px">
+
+
+
+<select style="width:250;height:40;font-size:15px;padding:15px">
+
+<option value="Department">Department</option>
+<option value="select">Neurology</option>
+<option value="select">Dentistry</option>
+<option value="select">Cardiac Clinic</option>
+
+</select><br><br>
+<select placeholder="Name" style="width:250;height:40;font-size:15px;padding:15px">
+<option value="Department">Doctor</option>
+<option value="select">Dr.Mohan</option>
+<option value="select">Dr.Rao</option>
+<option value="select">Dr.Shethal</option>
+
+</select>
+<input type="text" placeholder="Phone" style="width:250;height:20;font-size:15px;padding:15px"><br>
+<textarea cols="25" rows="7" style="font-size:15px;padding:15px">write your message here</textarea><br><br><br>
+<button class="btn btn-primary">Book an appointment</button><span style="color:grey">( We will be confirm by an Text Message )</span>
+<img src="https://www.free-css.com/assets/files/free-css-templates/preview/page296/mediplus-lite/assets/img/contact-img.png">
+</form>
+</div>
+<div class="section15">
+<div class="row">
+<div class="col-6" style="margin-top:60px">
+<h3>Sign up for newsletter</h3>
+<p>Cu qui soleat partiendo urbanitas. Eum aperiri indoctum eu,
+homero alterum.</p> 
+</div>
+<div class="col-6"  style="margin-top:60px">
+
+<input type="text" placeholder="Your email address" style="width:250;height:40;font-size:15px;padding:15px">
+<button class="btn btn-primary">subscribe</button>
+</div>
+</div>
+</div>
+<div class="section18" style="color:white">
+<div class="row">
+<div class="col-3">
+<h1>About Us</h1>
+<hr color="white" width="70%">
+<p>Lorem ipsum dolor sit am consectetur adipisicing elit do eiusmod tempor incididunt ut labore dolore magna.</p>
+</div>
+<div class="col-3">
+<h1>Quick Links</h1>
+<hr color="white" width="70%">
+
+<p>Home
+About Us<br>
+Services<br>
+Our Cases<br>
+Other Links<br>
+Consuling<br>
+Finance<br>
+Testimonial<br>
+FAQ<br>
+Contact Us</p>
+</div>
+<div class="col-3">
+<h1>Open Hours</h1>
+<hr color="white" width="70%">
+
+<p>Lorem ipsum dolor sit ame consectetur adipisicing elit do eiusmod tempor incididunt.</p>
+
+<p>Monday - Friday8.00-20.00<br>
+Saturday9.00-18.30<br>
+Monday - Thursday</p>
+</div>
+<div class="col-3">
+<h1>Newsletter</h1>
+<p>subscribe to our newsletter to get allour news in your inbox.. Lorem ipsum dolor sit amet, consectetur adipisicing elit,</p>
+<input type="text" placeholder="Your email address" style="width:250;height:40;font-size:15px;padding:15px"><br>
+<button class="btn btn-primary">submit</button>
+</div>
+
+</div>
+</div>
+<footer class="section20">
+<p>© Copyright 2045 | All Rights Reserved by wpthemesgrid</p>
+
+
+</footer>
+
+</body>
+</html>
